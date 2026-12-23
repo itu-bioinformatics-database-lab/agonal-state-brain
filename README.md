@@ -103,7 +103,3 @@ If you use this code, please cite the article above. Citation details will be ad
 ## License
 
 MIT License, see `LICENSE`.
-
-## Contact
-
-Ali Cakmak, Istanbul Technical University (ali.cakmak@itu.edu.tr)
